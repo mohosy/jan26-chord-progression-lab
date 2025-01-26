@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chord Progression Lab</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <p class="tag">January 26, 2025</p>
+      <h1>Chord Progression Lab</h1>
+      <p>Explore common progressions and play them with a tiny Web Audio synth.</p>
+    </header>
+
+    <section class="controls">
+      <label>Key
+        <select id="key">
+          <option>C</option><option>D</option><option>E</option><option>F</option><option>G</option><option>A</option><option>B</option>
+        </select>
+      </label>
+      <label>Scale
+        <select id="scale">
+          <option value="major">Major</option>
+          <option value="minor">Minor</option>
+        </select>
+      </label>
+      <label>Progression
+        <select id="prog">
+          <option value="1-5-6-4">I - V - vi - IV</option>
+          <option value="2-5-1">ii - V - I</option>
+          <option value="6-4-1-5">vi - IV - I - V</option>
+          <option value="1-4-5-4">I - IV - V - IV</option>
+        </select>
+      </label>
+      <button id="build">Build</button>
+      <button id="play">Play</button>
+    </section>
+
+    <section>
+      <h2>Chords</h2>
+      <div id="chords" class="chords"></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
